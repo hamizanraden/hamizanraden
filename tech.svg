@@ -1,32 +1,32 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="228" viewBox="0 0 1200 228">
-<rect width="1200" height="228" rx="18" fill="#1c1216"/><g><rect x="20" y="20" width="212" height="84" rx="12" fill="#2a1a20" stroke="#6e3a42" stroke-width="2"/>
-<rect x="20" y="20" width="212" height="8" fill="#c65b66"/>
-<text x="126" y="62" text-anchor="middle" font-family="'Consolas','Courier New',monospace" font-size="24" font-weight="700" fill="#dd8a92">L</text>
-<text x="126" y="88" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="19" font-weight="600" fill="#f6ece7">Laravel</text></g><g><rect x="252" y="20" width="212" height="84" rx="12" fill="#2a1a20" stroke="#6e3a42" stroke-width="2"/>
-<rect x="252" y="20" width="212" height="8" fill="#dd8a92"/>
-<text x="358" y="62" text-anchor="middle" font-family="'Consolas','Courier New',monospace" font-size="24" font-weight="700" fill="#dd8a92">B</text>
-<text x="358" y="88" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="19" font-weight="600" fill="#f6ece7">Blade</text></g><g><rect x="484" y="20" width="212" height="84" rx="12" fill="#2a1a20" stroke="#6e3a42" stroke-width="2"/>
-<rect x="484" y="20" width="212" height="8" fill="#c65b66"/>
-<text x="590" y="62" text-anchor="middle" font-family="'Consolas','Courier New',monospace" font-size="24" font-weight="700" fill="#dd8a92">php</text>
-<text x="590" y="88" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="19" font-weight="600" fill="#f6ece7">PHP</text></g><g><rect x="716" y="20" width="212" height="84" rx="12" fill="#2a1a20" stroke="#6e3a42" stroke-width="2"/>
-<rect x="716" y="20" width="212" height="8" fill="#dd8a92"/>
-<text x="822" y="62" text-anchor="middle" font-family="'Consolas','Courier New',monospace" font-size="24" font-weight="700" fill="#dd8a92">Py</text>
-<text x="822" y="88" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="19" font-weight="600" fill="#f6ece7">Python</text></g><g><rect x="948" y="20" width="212" height="84" rx="12" fill="#2a1a20" stroke="#6e3a42" stroke-width="2"/>
-<rect x="948" y="20" width="212" height="8" fill="#c65b66"/>
-<text x="1054" y="62" text-anchor="middle" font-family="'Consolas','Courier New',monospace" font-size="24" font-weight="700" fill="#dd8a92">St</text>
-<text x="1054" y="88" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="19" font-weight="600" fill="#f6ece7">Streamlit</text></g><g><rect x="20" y="124" width="212" height="84" rx="12" fill="#2a1a20" stroke="#6e3a42" stroke-width="2"/>
-<rect x="20" y="124" width="212" height="8" fill="#dd8a92"/>
-<text x="126" y="166" text-anchor="middle" font-family="'Consolas','Courier New',monospace" font-size="24" font-weight="700" fill="#dd8a92">C++</text>
-<text x="126" y="192" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="19" font-weight="600" fill="#f6ece7">C++</text></g><g><rect x="252" y="124" width="212" height="84" rx="12" fill="#2a1a20" stroke="#6e3a42" stroke-width="2"/>
-<rect x="252" y="124" width="212" height="8" fill="#c65b66"/>
-<text x="358" y="166" text-anchor="middle" font-family="'Consolas','Courier New',monospace" font-size="24" font-weight="700" fill="#dd8a92">JS</text>
-<text x="358" y="192" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="19" font-weight="600" fill="#f6ece7">JavaScript</text></g><g><rect x="484" y="124" width="212" height="84" rx="12" fill="#2a1a20" stroke="#6e3a42" stroke-width="2"/>
-<rect x="484" y="124" width="212" height="8" fill="#dd8a92"/>
-<text x="590" y="166" text-anchor="middle" font-family="'Consolas','Courier New',monospace" font-size="24" font-weight="700" fill="#dd8a92">Tw</text>
-<text x="590" y="192" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="19" font-weight="600" fill="#f6ece7">Tailwind</text></g><g><rect x="716" y="124" width="212" height="84" rx="12" fill="#2a1a20" stroke="#6e3a42" stroke-width="2"/>
-<rect x="716" y="124" width="212" height="8" fill="#c65b66"/>
-<text x="822" y="166" text-anchor="middle" font-family="'Consolas','Courier New',monospace" font-size="24" font-weight="700" fill="#dd8a92">Git</text>
-<text x="822" y="192" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="19" font-weight="600" fill="#f6ece7">Git</text></g><g><rect x="948" y="124" width="212" height="84" rx="12" fill="#2a1a20" stroke="#6e3a42" stroke-width="2"/>
-<rect x="948" y="124" width="212" height="8" fill="#dd8a92"/>
-<text x="1054" y="166" text-anchor="middle" font-family="'Consolas','Courier New',monospace" font-size="24" font-weight="700" fill="#dd8a92">GH</text>
-<text x="1054" y="192" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="19" font-weight="600" fill="#f6ece7">GitHub</text></g></svg>
+<rect width="1200" height="228" rx="18" fill="#201a1e"/><g><rect x="20" y="20" width="212" height="84" rx="12" fill="#2b2227" stroke="#5f4a50" stroke-width="2"/>
+<rect x="20" y="20" width="212" height="8" fill="#b57a82"/>
+<text x="126" y="62" text-anchor="middle" font-family="'Consolas','Courier New',monospace" font-size="24" font-weight="700" fill="#cfa0a6">L</text>
+<text x="126" y="88" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="19" font-weight="600" fill="#f3ece9">Laravel</text></g><g><rect x="252" y="20" width="212" height="84" rx="12" fill="#2b2227" stroke="#5f4a50" stroke-width="2"/>
+<rect x="252" y="20" width="212" height="8" fill="#cfa0a6"/>
+<text x="358" y="62" text-anchor="middle" font-family="'Consolas','Courier New',monospace" font-size="24" font-weight="700" fill="#cfa0a6">B</text>
+<text x="358" y="88" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="19" font-weight="600" fill="#f3ece9">Blade</text></g><g><rect x="484" y="20" width="212" height="84" rx="12" fill="#2b2227" stroke="#5f4a50" stroke-width="2"/>
+<rect x="484" y="20" width="212" height="8" fill="#b57a82"/>
+<text x="590" y="62" text-anchor="middle" font-family="'Consolas','Courier New',monospace" font-size="24" font-weight="700" fill="#cfa0a6">php</text>
+<text x="590" y="88" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="19" font-weight="600" fill="#f3ece9">PHP</text></g><g><rect x="716" y="20" width="212" height="84" rx="12" fill="#2b2227" stroke="#5f4a50" stroke-width="2"/>
+<rect x="716" y="20" width="212" height="8" fill="#cfa0a6"/>
+<text x="822" y="62" text-anchor="middle" font-family="'Consolas','Courier New',monospace" font-size="24" font-weight="700" fill="#cfa0a6">Py</text>
+<text x="822" y="88" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="19" font-weight="600" fill="#f3ece9">Python</text></g><g><rect x="948" y="20" width="212" height="84" rx="12" fill="#2b2227" stroke="#5f4a50" stroke-width="2"/>
+<rect x="948" y="20" width="212" height="8" fill="#b57a82"/>
+<text x="1054" y="62" text-anchor="middle" font-family="'Consolas','Courier New',monospace" font-size="24" font-weight="700" fill="#cfa0a6">St</text>
+<text x="1054" y="88" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="19" font-weight="600" fill="#f3ece9">Streamlit</text></g><g><rect x="20" y="124" width="212" height="84" rx="12" fill="#2b2227" stroke="#5f4a50" stroke-width="2"/>
+<rect x="20" y="124" width="212" height="8" fill="#cfa0a6"/>
+<text x="126" y="166" text-anchor="middle" font-family="'Consolas','Courier New',monospace" font-size="24" font-weight="700" fill="#cfa0a6">C++</text>
+<text x="126" y="192" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="19" font-weight="600" fill="#f3ece9">C++</text></g><g><rect x="252" y="124" width="212" height="84" rx="12" fill="#2b2227" stroke="#5f4a50" stroke-width="2"/>
+<rect x="252" y="124" width="212" height="8" fill="#b57a82"/>
+<text x="358" y="166" text-anchor="middle" font-family="'Consolas','Courier New',monospace" font-size="24" font-weight="700" fill="#cfa0a6">JS</text>
+<text x="358" y="192" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="19" font-weight="600" fill="#f3ece9">JavaScript</text></g><g><rect x="484" y="124" width="212" height="84" rx="12" fill="#2b2227" stroke="#5f4a50" stroke-width="2"/>
+<rect x="484" y="124" width="212" height="8" fill="#cfa0a6"/>
+<text x="590" y="166" text-anchor="middle" font-family="'Consolas','Courier New',monospace" font-size="24" font-weight="700" fill="#cfa0a6">Tw</text>
+<text x="590" y="192" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="19" font-weight="600" fill="#f3ece9">Tailwind</text></g><g><rect x="716" y="124" width="212" height="84" rx="12" fill="#2b2227" stroke="#5f4a50" stroke-width="2"/>
+<rect x="716" y="124" width="212" height="8" fill="#b57a82"/>
+<text x="822" y="166" text-anchor="middle" font-family="'Consolas','Courier New',monospace" font-size="24" font-weight="700" fill="#cfa0a6">Git</text>
+<text x="822" y="192" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="19" font-weight="600" fill="#f3ece9">Git</text></g><g><rect x="948" y="124" width="212" height="84" rx="12" fill="#2b2227" stroke="#5f4a50" stroke-width="2"/>
+<rect x="948" y="124" width="212" height="8" fill="#cfa0a6"/>
+<text x="1054" y="166" text-anchor="middle" font-family="'Consolas','Courier New',monospace" font-size="24" font-weight="700" fill="#cfa0a6">GH</text>
+<text x="1054" y="192" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="19" font-weight="600" fill="#f3ece9">GitHub</text></g></svg>

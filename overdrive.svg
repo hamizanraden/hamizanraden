@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="580" height="230" viewBox="0 0 580 230">
-<rect width="580" height="230" rx="18" fill="#2a1a20" stroke="#6e3a42" stroke-width="2"/>
-<rect width="580" height="12" fill="#c65b66"/>
-<rect x="30" y="30" width="11" height="11" fill="#c65b66"/><rect x="46" y="30" width="11" height="11" fill="#dd8a92"/><rect x="62" y="30" width="11" height="11" fill="#6e3a42"/><rect x="78" y="30" width="11" height="11" fill="#c65b66"/><rect x="94" y="30" width="11" height="11" fill="#dd8a92"/>
-<text x="550" y="44" text-anchor="end" font-family="'Consolas','Courier New',monospace" font-size="15" font-weight="700" fill="#e5b3b8">LAGI DIBANGUN</text>
-<text x="30" y="82" font-family="'Segoe UI',Arial,sans-serif" font-size="32" font-weight="800" fill="#f6ece7">OVERDRIVE</text>
-<text x="30" y="104" font-family="'Segoe UI',Arial,sans-serif" font-size="20" fill="#c2a0a4">Game mobile Mini 4WD: garasi,</text><text x="30" y="131" font-family="'Segoe UI',Arial,sans-serif" font-size="20" fill="#c2a0a4">koleksi, dan balapan. Lobby UI</text><text x="30" y="158" font-family="'Segoe UI',Arial,sans-serif" font-size="20" fill="#c2a0a4">pixel merah lagi diiterasi.</text>
-<text x="30" y="208" font-family="'Consolas','Courier New',monospace" font-size="17" font-weight="700" fill="#dd8a92">Mobile Game · UI/UX</text>
+<rect width="580" height="230" rx="18" fill="#2b2227" stroke="#5f4a50" stroke-width="2"/>
+<rect width="580" height="12" fill="#b57a82"/>
+<rect x="30" y="30" width="11" height="11" fill="#b57a82"/><rect x="46" y="30" width="11" height="11" fill="#cfa0a6"/><rect x="62" y="30" width="11" height="11" fill="#5f4a50"/><rect x="78" y="30" width="11" height="11" fill="#b57a82"/><rect x="94" y="30" width="11" height="11" fill="#cfa0a6"/>
+<text x="550" y="44" text-anchor="end" font-family="'Consolas','Courier New',monospace" font-size="15" font-weight="700" fill="#d8b8bc">LAGI DIBANGUN</text>
+<text x="30" y="82" font-family="'Segoe UI',Arial,sans-serif" font-size="32" font-weight="800" fill="#f3ece9">OVERDRIVE</text>
+<text x="30" y="104" font-family="'Segoe UI',Arial,sans-serif" font-size="20" fill="#b3a0a3">Game mobile Mini 4WD: garasi,</text><text x="30" y="131" font-family="'Segoe UI',Arial,sans-serif" font-size="20" fill="#b3a0a3">koleksi, dan balapan. Lobby UI</text><text x="30" y="158" font-family="'Segoe UI',Arial,sans-serif" font-size="20" fill="#b3a0a3">pixel merah lagi diiterasi.</text>
+<text x="30" y="208" font-family="'Consolas','Courier New',monospace" font-size="17" font-weight="700" fill="#cfa0a6">Mobile Game · UI/UX</text>
 </svg>
