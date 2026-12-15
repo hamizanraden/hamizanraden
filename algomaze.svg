@@ -1,9 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="580" height="230" viewBox="0 0 580 230">
-<rect width="580" height="230" rx="18" fill="#2b2227" stroke="#5f4a50" stroke-width="2"/>
-<rect width="580" height="12" fill="#b57a82"/>
-<rect x="30" y="30" width="11" height="11" fill="#b57a82"/><rect x="46" y="30" width="11" height="11" fill="#cfa0a6"/><rect x="62" y="30" width="11" height="11" fill="#5f4a50"/><rect x="78" y="30" width="11" height="11" fill="#b57a82"/><rect x="94" y="30" width="11" height="11" fill="#cfa0a6"/>
-<text x="550" y="44" text-anchor="end" font-family="'Consolas','Courier New',monospace" font-size="15" font-weight="700" fill="#d8b8bc">KONTRIBUTOR</text>
-<text x="30" y="82" font-family="'Segoe UI',Arial,sans-serif" font-size="32" font-weight="800" fill="#f3ece9">AlgoMaze</text>
-<text x="30" y="104" font-family="'Segoe UI',Arial,sans-serif" font-size="20" fill="#b3a0a3">Game maze berbasis algoritma:</text><text x="30" y="131" font-family="'Segoe UI',Arial,sans-serif" font-size="20" fill="#b3a0a3">pengembangan fitur, leaderboard,</text><text x="30" y="158" font-family="'Segoe UI',Arial,sans-serif" font-size="20" fill="#b3a0a3">dan perbaikan bug.</text>
-<text x="30" y="208" font-family="'Consolas','Courier New',monospace" font-size="17" font-weight="700" fill="#cfa0a6">C++ · SDL2 · ImGui</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="230" viewBox="0 0 580 230" role="img" aria-label="AlgoMaze">
+<rect width="580" height="230" rx="16" fill="#22181c" stroke="#4a343a"/>
+<rect x="36" y="28" width="12" height="12" fill="#7a2e35"/><rect x="54" y="28" width="12" height="12" fill="#c98a90"/><rect x="72" y="28" width="12" height="12" fill="#e8c4c6"/><rect x="90" y="28" width="12" height="12" fill="#7a2e35"/><text x="544" y="44" text-anchor="end" font-family="Consolas,monospace" font-size="17" fill="#c98a90">04 · KONTRIBUTOR</text>
+<text x="34" y="92" font-family="Segoe UI,Arial" font-size="33" font-weight="bold" fill="#faf3ef">AlgoMaze</text>
+<text x="36" y="118" font-family="Segoe UI,Arial" font-size="20" fill="#b8a6a8">Game maze berbasis algoritma:</text><text x="36" y="146" font-family="Segoe UI,Arial" font-size="20" fill="#b8a6a8">pengembangan fitur, leaderboard,</text><text x="36" y="174" font-family="Segoe UI,Arial" font-size="20" fill="#b8a6a8">dan perbaikan bug.</text>
+<text x="36" y="204" font-family="Consolas,monospace" font-size="17" fill="#e8c4c6">C++ · SDL2 · ImGui</text></svg>
