@@ -1,5 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="660" height="120" viewBox="0 0 660 120">
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="120" viewBox="0 0 660 120" role="img" aria-label="Halo, aku Raden!">
+<style>
+.letter{animation:type 7s infinite backwards}
+.cursor{animation:cursor 7s steps(17) infinite, blink 0.8s steps(1) infinite}
+@keyframes type{0%,100%{opacity:0}1%,80%{opacity:1}84%{opacity:0}}
+@keyframes cursor{0%{transform:translateX(-444px)}26%,84%{transform:translateX(0)}98%,100%{transform:translateX(-444px)}}
+@keyframes blink{0%,60%{opacity:1}61%,100%{opacity:0.15}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
 <rect width="660" height="120" rx="16" fill="#160409"/>
-<rect x="28" y="24" width="12" height="12" fill="#e62e40"/><rect x="45" y="24" width="12" height="12" fill="#ff4d5e"/><rect x="62" y="24" width="12" height="12" fill="#7a101c"/><rect x="79" y="24" width="12" height="12" fill="#e62e40"/><rect x="96" y="24" width="12" height="12" fill="#ff4d5e"/><rect x="113" y="24" width="12" height="12" fill="#7a101c"/>
-<text x="28" y="92" font-family="'Segoe UI',Arial,sans-serif" font-size="52" font-weight="800" fill="#fff3ee">Halo, aku <tspan fill="#ff4d5e">Raden!</tspan></text>
+<rect x="28" y="22" width="12" height="12" fill="#e62e40"/><rect x="45" y="22" width="12" height="12" fill="#ff4d5e"/><rect x="62" y="22" width="12" height="12" fill="#7a101c"/><rect x="79" y="22" width="12" height="12" fill="#e62e40"/><rect x="96" y="22" width="12" height="12" fill="#ff4d5e"/><rect x="113" y="22" width="12" height="12" fill="#7a101c"/>
+<g font-family="Consolas,'Courier New',monospace" font-size="44" font-weight="bold">
+<text x="34" y="90" fill="#e62e40">&gt;</text>
+<text class="letter" x="86" y="90" fill="#fff3ee" style="animation-delay:0.00s">H</text><text class="letter" x="113" y="90" fill="#fff3ee" style="animation-delay:0.11s">a</text><text class="letter" x="140" y="90" fill="#fff3ee" style="animation-delay:0.22s">l</text><text class="letter" x="167" y="90" fill="#fff3ee" style="animation-delay:0.33s">o</text><text class="letter" x="194" y="90" fill="#fff3ee" style="animation-delay:0.44s">,</text><text class="letter" x="221" y="90" fill="#fff3ee" style="animation-delay:0.55s">&#160;</text><text class="letter" x="248" y="90" fill="#fff3ee" style="animation-delay:0.66s">a</text><text class="letter" x="275" y="90" fill="#fff3ee" style="animation-delay:0.77s">k</text><text class="letter" x="302" y="90" fill="#fff3ee" style="animation-delay:0.88s">u</text><text class="letter" x="329" y="90" fill="#fff3ee" style="animation-delay:0.99s">&#160;</text><text class="letter" x="356" y="90" fill="#ff4d5e" style="animation-delay:1.10s">R</text><text class="letter" x="383" y="90" fill="#ff4d5e" style="animation-delay:1.21s">a</text><text class="letter" x="410" y="90" fill="#ff4d5e" style="animation-delay:1.32s">d</text><text class="letter" x="437" y="90" fill="#ff4d5e" style="animation-delay:1.43s">e</text><text class="letter" x="464" y="90" fill="#ff4d5e" style="animation-delay:1.54s">n</text><text class="letter" x="491" y="90" fill="#ff4d5e" style="animation-delay:1.65s">!</text>
+<rect class="cursor" x="524" y="52" width="5" height="42" fill="#ff4d5e"/>
+</g>
 </svg>
