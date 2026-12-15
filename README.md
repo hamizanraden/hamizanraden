@@ -1,4 +1,4 @@
-![Raden Hamizan Rizky Kusuma — Web Dev x UI/UX](./github-banner-raden-pixel-merah.png)
+![Raden Hamizan Rizky Kusuma — Web Dev x UI/UX](./banner.svg)
 
 <img align="right" src="./car.svg" alt="Mobil Mini 4WD pixel merah" width="300">
 
@@ -29,6 +29,10 @@ Aku mahasiswa Rekayasa Perangkat Lunak di Universitas Pendidikan Indonesia. Aku 
 ## ■ Lagi kukerjakan
 
 - **UlasAI** — konsep agentic AI buat mendeteksi ulasan buzzer dan menjaga reputasi UMKM
+
+## ■ Sirkuit kontribusi
+
+![Sirkuit kontribusi — 233 kontribusi dalam setahun terakhir](./contribution.svg)
 
 ## ■ GitHub dalam angka
 
