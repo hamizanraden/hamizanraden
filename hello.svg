@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="120" viewBox="0 0 660 120">
+<rect width="660" height="120" rx="16" fill="#160409"/>
+<rect x="28" y="24" width="12" height="12" fill="#e62e40"/><rect x="45" y="24" width="12" height="12" fill="#ff4d5e"/><rect x="62" y="24" width="12" height="12" fill="#7a101c"/><rect x="79" y="24" width="12" height="12" fill="#e62e40"/><rect x="96" y="24" width="12" height="12" fill="#ff4d5e"/><rect x="113" y="24" width="12" height="12" fill="#7a101c"/>
+<text x="28" y="92" font-family="'Segoe UI',Arial,sans-serif" font-size="52" font-weight="800" fill="#fff3ee">Halo, aku <tspan fill="#ff4d5e">Raden!</tspan></text>
+</svg>

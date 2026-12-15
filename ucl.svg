@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="230" viewBox="0 0 580 230">
+<rect width="580" height="230" rx="18" fill="#24060d" stroke="#7a101c" stroke-width="2"/>
+<rect width="580" height="12" fill="#e62e40"/>
+<rect x="30" y="30" width="11" height="11" fill="#e62e40"/><rect x="46" y="30" width="11" height="11" fill="#ff4d5e"/><rect x="62" y="30" width="11" height="11" fill="#7a101c"/><rect x="78" y="30" width="11" height="11" fill="#e62e40"/><rect x="94" y="30" width="11" height="11" fill="#ff4d5e"/>
+<text x="550" y="44" text-anchor="end" font-family="'Consolas','Courier New',monospace" font-size="15" font-weight="700" fill="#ffa8af">KONTRIBUTOR</text>
+<text x="30" y="82" font-family="'Segoe UI',Arial,sans-serif" font-size="32" font-weight="800" fill="#fff3ee">UCL League Simulator</text>
+<text x="30" y="104" font-family="'Segoe UI',Arial,sans-serif" font-size="20" fill="#d69aa0">Prediksi juara Liga Champions dengan</text><text x="30" y="131" font-family="'Segoe UI',Arial,sans-serif" font-size="20" fill="#d69aa0">simulasi Monte Carlo: tema visual,</text><text x="30" y="158" font-family="'Segoe UI',Arial,sans-serif" font-size="20" fill="#d69aa0">komponen UI, dan model rating.</text>
+<text x="30" y="208" font-family="'Consolas','Courier New',monospace" font-size="17" font-weight="700" fill="#ff4d5e">Python · Streamlit · Plotly</text>
+</svg>

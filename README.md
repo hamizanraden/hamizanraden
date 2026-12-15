@@ -1,49 +1,46 @@
+![Raden Hamizan Rizky Kusuma — Web Dev x UI/UX](./github-banner-raden-pixel-merah.png)
+
+<img align="right" src="./car.svg" alt="Mobil Mini 4WD pixel merah" width="300">
+
+<img src="./hello.svg" alt="Halo, aku Raden!" width="330">
+
+Aku mahasiswa Rekayasa Perangkat Lunak di Universitas Pendidikan Indonesia. Aku suka membangun produk yang bukan cuma jalan, tapi juga enak dilihat dan gampang dipakai — dari merancang alur dan tampilannya, sampai mengimplementasikannya jadi web yang responsif.
+
+<br clear="both">
+
+## ■ Teknologi & alat yang kupakai
+
+![Laravel, Blade, PHP, Python, Streamlit, C++, JavaScript, Tailwind CSS, Git, GitHub](./tech.svg)
+
+## ■ Project pilihan
+
 <p align="center">
-  <img src="./github-banner-raden-pixel-merah.png" alt="Raden Hamizan Rizky Kusuma — Web Dev x UI/UX" width="100%">
+  <a href="https://github.com/Laleilish/KulinerMasyarakat"><img src="./kuliner.svg" width="46%" alt="KulinerMasyarakat — Aplikasi web kuliner Laravel. Kontributor: user management, workflow penolakan tempat + notifikasi, fitur hidden gem."></a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/AdzrilIlham/Website_Himatun_Ayat"><img src="./himatun.svg" width="46%" alt="Website Himatun Ayat — Website Laravel/Livewire. Kontributor: modul manajemen donasi + export, modal pembayaran donasi."></a>
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/radenhamizanrizkykusuma">
-    <img src="https://img.shields.io/badge/LinkedIn-E62E40?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-  </a>
-  <a href="https://github.com/hamizanraden">
-    <img src="https://img.shields.io/badge/GitHub-2A070D?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
-  </a>
+  <a href="https://github.com/Laleilish/UCL-League-Simulator"><img src="./ucl.svg" width="46%" alt="UCL League Simulator — Prediksi juara Liga Champions dengan Monte Carlo. Kontributor: tema visual, komponen UI, model rating."></a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/hanz-fr/algomaze"><img src="./algomaze.svg" width="46%" alt="AlgoMaze — Game maze C++ SDL2/ImGui. Kontributor: pengembangan fitur, leaderboard, perbaikan bug."></a>
 </p>
 
-### ■ Tentang aku
+<p align="center">
+  <a href="https://github.com/nanandr/food-note"><img src="./foodnote.svg" width="46%" alt="Food Note — Aplikasi catatan resep C++. Kontributor: logika hapus resep dan perbaikan bug."></a>&nbsp;&nbsp;&nbsp;&nbsp;<img src="./overdrive.svg" width="46%" alt="OVERDRIVE — Game mobile Mini 4WD yang lagi kubangun: garasi, koleksi, dan balapan.">
+</p>
 
-Mahasiswa Rekayasa Perangkat Lunak di Universitas Pendidikan Indonesia dengan
-minat di **web development** dan **UI/UX design**. Aku suka membangun produk
-yang bukan cuma jalan, tapi juga enak dilihat dan gampang dipakai — dari
-merancang alur dan tampilannya, sampai mengimplementasikannya. Terbuka buat
-belajar, kolaborasi, dan masukan.
-
-### ■ Lagi kukerjakan
+## ■ Lagi kukerjakan
 
 - **OVERDRIVE** — game mobile Mini 4WD: garasi, koleksi, dan balapan
 - **UlasAI** — konsep agentic AI buat mendeteksi ulasan buzzer dan menjaga reputasi UMKM
 
-### ■ Project pilihan
+## ■ GitHub dalam angka
 
-| Project | Peran | Kontribusiku |
-|---|---|---|
-| [KulinerMasyarakat](https://github.com/Laleilish/KulinerMasyarakat) | Kontributor | Aplikasi web Laravel — user management, workflow penolakan tempat + notifikasi, perbaikan fitur hidden gem dan navbar admin mobile |
-| [Website_Himatun_Ayat](https://github.com/AdzrilIlham/Website_Himatun_Ayat) | Kontributor | Website Laravel/Livewire — modul manajemen donasi + export, modal pembayaran donasi dengan countdown |
-| [UCL-League-Simulator](https://github.com/Laleilish/UCL-League-Simulator) | Kontributor | Aplikasi Python/Streamlit prediksi juara Liga Champions — tema visual & CSS UI, komponen UI, model rating |
-| [algomaze](https://github.com/hanz-fr/algomaze) | Kontributor | Game maze C++ dengan SDL2/ImGui — pengembangan fitur, leaderboard, dan perbaikan bug |
-| [food-note](https://github.com/nanandr/food-note) | Kontributor | Aplikasi catatan resep C++ dengan CMake — logika hapus resep dan perbaikan bug |
+Per 16 Desember 2026
 
-### ■ Tools & teknologi
+![233 kontribusi setahun terakhir · 11 repo publik · 5 project dipin · 10 pengikut](./stats.svg)
 
-![Laravel](https://img.shields.io/badge/Laravel-E62E40?style=flat-square&logo=laravel&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-2A070D?style=flat-square&logo=php&logoColor=white)
-![Python](https://img.shields.io/badge/Python-E62E40?style=flat-square&logo=python&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-2A070D?style=flat-square&logo=streamlit&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-E62E40?style=flat-square&logo=cplusplus&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-2A070D?style=flat-square&logo=javascript&logoColor=white)
-![Git](https://img.shields.io/badge/Git-2A070D?style=flat-square&logo=git&logoColor=white)
+[■ Lihat repo publik ↗](https://github.com/hamizanraden?tab=repositories)
 
----
+## ■ Connect with me
 
-<p align="center"><i>Open to connect — terutama soal web development &amp; UI/UX.</i></p>
+<p align="center">
+  <a href="https://www.linkedin.com/in/radenhamizanrizkykusuma"><img src="./linkedin.svg" width="36%" alt="LinkedIn"></a>&nbsp;&nbsp;&nbsp;<a href="https://github.com/hamizanraden"><img src="./github.svg" width="36%" alt="GitHub"></a>
+</p>
