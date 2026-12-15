@@ -23,12 +23,11 @@ Aku mahasiswa Rekayasa Perangkat Lunak di Universitas Pendidikan Indonesia. Aku 
 </p>
 
 <p align="center">
-  <a href="https://github.com/nanandr/food-note"><img src="./foodnote.svg" width="46%" alt="Food Note — Aplikasi catatan resep C++. Kontributor: logika hapus resep dan perbaikan bug."></a>&nbsp;&nbsp;&nbsp;&nbsp;<img src="./overdrive.svg" width="46%" alt="OVERDRIVE — Game mobile Mini 4WD yang lagi kubangun: garasi, koleksi, dan balapan.">
+  <a href="https://github.com/nanandr/food-note"><img src="./foodnote.svg" width="46%" alt="Food Note — Aplikasi catatan resep C++. Kontributor: logika hapus resep dan perbaikan bug."></a>
 </p>
 
 ## ■ Lagi kukerjakan
 
-- **OVERDRIVE** — game mobile Mini 4WD: garasi, koleksi, dan balapan
 - **UlasAI** — konsep agentic AI buat mendeteksi ulasan buzzer dan menjaga reputasi UMKM
 
 ## ■ GitHub dalam angka
