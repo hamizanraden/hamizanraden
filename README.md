@@ -1,6 +1,6 @@
 ![Raden Hamizan Rizky Kusuma — Web Dev x UI/UX](./banner.svg)
 
-<img align="right" src="./car.svg" alt="Mobil Mini 4WD pixel merah" width="300">
+<img align="right" src="./dragon.svg" alt="Naga pixel merah beranimasi" width="320">
 
 <img src="./hello.svg" alt="Halo, aku Raden!" width="330">
 
@@ -45,5 +45,5 @@ Per 16 Desember 2026
 ## ■ Connect with me
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/radenhamizanrizkykusuma"><img src="./linkedin.svg" width="36%" alt="LinkedIn"></a>&nbsp;&nbsp;&nbsp;<a href="https://github.com/hamizanraden"><img src="./github.svg" width="36%" alt="GitHub"></a>
+  <a href="https://www.linkedin.com/in/radenhamizanrizkykusuma"><img src="./linkedin.svg" width="31%" alt="LinkedIn — radenhamizanrizkykusuma"></a>&nbsp;&nbsp;<a href="mailto:hamizanraden@gmail.com"><img src="./gmail.svg" width="31%" alt="Gmail — hamizanraden@gmail.com"></a>&nbsp;&nbsp;<a href="https://www.instagram.com/rahizuma"><img src="./instagram.svg" width="31%" alt="Instagram — @rahizuma"></a>
 </p>

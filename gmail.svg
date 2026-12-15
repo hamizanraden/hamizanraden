@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="104" viewBox="0 0 440 104" role="img" aria-label="Gmail hamizanraden@gmail.com">
+<rect width="440" height="104" rx="20" fill="#2e2025" stroke="#4a343a" stroke-width="3"/>
+<rect x="356" y="14" width="12" height="12" fill="#7a2e35"/><rect x="374" y="14" width="12" height="12" fill="#c98a90"/><rect x="392" y="14" width="12" height="12" fill="#e8c4c6"/><rect x="410" y="14" width="12" height="12" fill="#7a2e35"/>
+<circle cx="58" cy="52" r="31" fill="#22181c" opacity=".35"/>
+<g transform="translate(39,33) scale(1.6)"><path d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457z" fill="#e07070"/></g>
+<text x="106" y="50" font-family="Segoe UI,Arial" font-size="30" font-weight="bold" fill="#faf3ef">Gmail</text>
+<text x="106" y="80" font-family="Consolas,monospace" font-size="17" fill="#b8a6a8">hamizanraden@gmail.com</text>
+<path d="M386 72 L406 52 M392 52 H406 V66" fill="none" stroke="#c98a90" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
