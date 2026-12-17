@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="230" viewBox="0 0 580 230" role="img" aria-label="F.R.I.D.A.Y">
+<rect width="580" height="230" rx="16" fill="#22181c" stroke="#4a343a"/>
+<rect x="36" y="28" width="12" height="12" fill="#7a2e35"/><rect x="54" y="28" width="12" height="12" fill="#c98a90"/><rect x="72" y="28" width="12" height="12" fill="#e8c4c6"/><rect x="90" y="28" width="12" height="12" fill="#7a2e35"/><text x="544" y="44" text-anchor="end" font-family="Consolas,monospace" font-size="17" fill="#c98a90">06 · KONTRIBUTOR</text>
+<text x="34" y="92" font-family="Segoe UI,Arial" font-size="33" font-weight="bold" fill="#faf3ef">F.R.I.D.A.Y</text>
+<text x="36" y="118" font-family="Segoe UI,Arial" font-size="20" fill="#b8a6a8">Sistem informasi UPI Cibiru</text><text x="36" y="146" font-family="Segoe UI,Arial" font-size="20" fill="#b8a6a8">Portal admin, jadwal ketersediaan dosen,</text><text x="36" y="174" font-family="Segoe UI,Arial" font-size="20" fill="#b8a6a8">dan peminjaman ruang organisasi.</text>
+<text x="36" y="204" font-family="Consolas,monospace" font-size="17" fill="#e8c4c6">React · Laravel REST API</text></svg>

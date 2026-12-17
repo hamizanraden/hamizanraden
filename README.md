@@ -23,7 +23,7 @@ Aku mahasiswa Rekayasa Perangkat Lunak di Universitas Pendidikan Indonesia. Aku 
 </p>
 
 <p align="center">
-  <a href="https://github.com/nanandr/food-note"><img src="./foodnote.svg" width="46%" alt="Food Note — Aplikasi catatan resep C++. Kontributor: logika hapus resep dan perbaikan bug."></a>
+  <a href="https://github.com/nanandr/food-note"><img src="./foodnote.svg" width="46%" alt="Food Note — Aplikasi catatan resep C++. Kontributor: logika hapus resep dan perbaikan bug."></a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/Sistem-Informasi-RPL-UPI/F.R.I.D.A.Y"><img src="./friday.svg" width="46%" alt="F.R.I.D.A.Y — Sistem informasi UPI Cibiru. Kontribusi saya meliputi portal admin, ketersediaan dosen, dan peminjaman ruang organisasi."></a>
 </p>
 
 ## ■ Lagi kukerjakan
